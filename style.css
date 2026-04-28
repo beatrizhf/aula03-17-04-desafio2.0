@@ -72,7 +72,6 @@ header h1{
     z-index: 102; 
 }
 
-
 .hero {
     background-image:url("../img/flor7.jpg");
     max-width: 100%;
@@ -121,7 +120,80 @@ header h1{
     color:#88471e;
     font-size: 0.8em;
     text-align: center;
-  }
+ }
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color .2s, box-shadow .2s;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #88471e;
+  box-shadow: 0 0 0 3px rgba(172, 116, 64, 0.15);
+}
+
+fieldset{
+  width: 60%;
+}
+
+td {
+  padding: 15px 8px;
+  text-align: left;
+}
+
+th{
+  color:#88471e;
+}
+
+legend{
+  font-size: 0.7em;
+  color:rgba(56, 56, 56, 0.521);
+}
+form{
+  margin:15px;
+}
+label {
+  margin: 10px;
+  font-size: 0.9em;
+}
+
+input{
+  width: 60%;
+  margin: 5px;
+}
+ 
+.botoes button{
+  margin-top: 8px;
+  background-color:#a36c4cd5;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #88471e;
+  color: white;
+}
+.botoes :hover{
+  background-color:#633117fd;
+  transition: 0.5s;
+}
+
+caption{
+  color:#88471e;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+table, tr, td {
+  width: 60%;
+  border: 2px solid #88471e;
+  border-collapse: collapse;
+  margin: 15px;
+  font-size: 0.9em;
+}
+
   footer {
     background-color: #9c694c;
     text-align: center;
